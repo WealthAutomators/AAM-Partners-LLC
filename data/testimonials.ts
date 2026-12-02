@@ -6,7 +6,7 @@ export const testimonials: Testimonial[] = [
     name: "Marcus T.",
     rating: 5,
     text: "Got the Smart Power Strip as a gift for my sister and ended up wanting one myself. What won us both over: app & voice control.",
-    location: "Virginia Beach, VA",
+    location: "Austin, TX",
   },
   {
     id: "2",
@@ -69,6 +69,6 @@ export const testimonials: Testimonial[] = [
     name: "Lisa D.",
     rating: 5,
     text: "Replaced an older one with the Soft Plush Baby Blanket and it's a clear upgrade. Details like the hypoallergenic and the machine washable make it a pleasure to use.",
-    location: "Virginia Beach, VA",
+    location: "Denver, CO",
   },
 ];
