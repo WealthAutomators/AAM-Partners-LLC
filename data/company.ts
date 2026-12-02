@@ -4,13 +4,6 @@ export const company = {
   description:
     "AAM Partners LLC brings together quality products across multiple categories, helping families find everything they need in one trusted online marketplace.",
   email: "aampartnersllc1@gmail.com",
-  address: {
-    street: "717 S Military Hwy",
-    city: "Virginia Beach",
-    state: "VA",
-    zip: "23464",
-    country: "United States",
-  },
   social: {
     instagram: "https://instagram.com/aampartnersllc",
     facebook: "https://facebook.com/aampartnersllc",
